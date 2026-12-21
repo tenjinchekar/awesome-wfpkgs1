@@ -1,6 +1,6 @@
 {
-    "input_file": "input/test_rg_3.bam",
-    "expected_output": "expected/expected.test_rg_3_fastqc.out.gz",
+    "input_file": "tests/input/test_rg_3.bam",
+    "expected_output": "tests/expected/expected.test_rg_3_fastqc.out.gz",
     "publish_dir": "outdir",
     "cpus": 1,
     "mem": 0.5
