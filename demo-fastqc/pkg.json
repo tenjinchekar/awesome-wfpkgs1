@@ -1,0 +1,37 @@
+{
+    "name": "demo-fastqc",
+    "version": "0.2.0",
+    "description": "FastQC tool",
+    "main": "main.nf",
+    "deprecated": false,
+    "keywords": [
+        "bioinformatics",
+        "seq",
+        "qc metrics"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/tenjinchekar/awesome-wfpkgs1.git"
+    },
+    "container": {
+        "registries": [
+            {
+                "registry": "ghcr.io",
+                "type": "docker",
+                "org": "tenjinchekar",
+                "default": true
+            }
+        ]
+    },
+    "dependencies": [],
+    "devDependencies": [],
+    "contributors": [
+        {
+            "name": "Naoki Amano",
+            "email": "naoki.amano@gmail.com"
+        }
+    ],
+    "license": "Apache License 2.0",
+    "bugReport": "https://github.com/tenjinchekar/awesome-wfpkgs1/issues",
+    "homepage": "https://github.com/tenjinchekar/awesome-wfpkgs1#readme"
+}
